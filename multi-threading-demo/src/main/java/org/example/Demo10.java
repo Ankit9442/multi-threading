@@ -47,7 +47,7 @@ class Box {
         System.out.println("Produce : " + value);
         this.value = value;
         this.flag = true;
-        notify();
+        notifyAll();
     }
 
     public synchronized void consume() throws InterruptedException {
@@ -56,7 +56,7 @@ class Box {
         }
         System.out.println("Consume : " + this.value);
         this.flag = false;
-        notify();
+        notifyAll();
     }
 }
 
