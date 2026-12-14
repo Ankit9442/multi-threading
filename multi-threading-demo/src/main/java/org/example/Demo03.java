@@ -1,6 +1,6 @@
 package org.example;
 
-public class Demo3 {
+public class Demo03 {
 
     public static void main(String[] args) {
         // creating a thread by implementing Runnable interface

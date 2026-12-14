@@ -1,6 +1,6 @@
 package org.example;
 
-public class Demo9 {
+public class Demo09 {
 
     // Remove volatile keyword to see memory visibility
     public static volatile boolean flag = true;

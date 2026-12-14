@@ -1,6 +1,6 @@
 package org.example;
 
-public class Demo5 {
+public class Demo05 {
     public static void main(String[] args) throws InterruptedException {
 
 

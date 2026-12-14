@@ -1,6 +1,6 @@
 package org.example;
 
-public class Demo4 {
+public class Demo04 {
     public static void main(String[] args) throws InterruptedException {
 
         // Life Cylce of Thread

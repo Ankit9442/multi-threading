@@ -1,6 +1,6 @@
 package org.example;
 
-public class Demo7 {
+public class Demo07 {
     public static void main(String[] args) throws InterruptedException {
         // Daemon Thread
         Thread daemonThread = new Thread(()->{
